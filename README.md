@@ -1,16 +1,14 @@
 # Hi, I'm Karthick V 👋
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=58A6FF&width=500&lines=Aspiring+Software+Developer;AI+%26+Data+Science+Student;Learning+DSA+%26+Backend+Development" alt="Typing SVG" />
-</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=58A6FF&width=500&lines=Aspiring+Software+Developer;AI+%26+Data+Science+Student;Learning+DSA+%26+Backend+Development)
 
-🎓 B.Tech in Artificial Intelligence and Data Science
-💻 Interested in Software Engineering and Backend Development
+🎓 B.Tech in Artificial Intelligence and Data Science  
+💻 Interested in Software Engineering and Backend Development  
 🌱 Currently strengthening my problem-solving and development skills.
 
 ---
 
-### About Me
+## About Me
 
 - Building a strong foundation in Data Structures and Algorithms.
 - Practicing problem-solving using Java.
@@ -20,19 +18,15 @@
 
 ---
 
-### Tech Stack
+## Tech Stack
 
 **Languages**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=java,python,html,css](https://skillicons.dev/icons?i=java,python,html,css)" />
-\</p>
+![Java](https://skillicons.dev/icons?i=java) ![Python](https://skillicons.dev/icons?i=python) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css)
 
 **Database & Tools**
 
-\<p>
- \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode](https://skillicons.dev/icons?i=mysql,git,github,vscode)" />
-\</p>
+![MySQL](https://skillicons.dev/icons?i=mysql) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VS Code](https://skillicons.dev/icons?i=vscode)
 
 **Core Concepts**
 
@@ -42,28 +36,25 @@
 
 ---
 
-### Featured Projects
+## Featured Projects
 
-**1. ATM Management System**
-
+### 1. ATM Management System
 - Developed a Java-based ATM application.
 - Practiced object-oriented programming concepts.
 - Implemented basic ATM-related operations.
 
-**2. Library Management System**
-
+### 2. Library Management System
 - Developed a project focused on managing library operations.
 - Explored programming logic and application structure.
 
-**3. AI-Based Electricity Demand Forecasting**
-
+### 3. AI-Based Electricity Demand Forecasting
 - Working on electricity demand and peak demand prediction for the Delhi power system.
 - Exploring machine learning techniques for demand forecasting.
 - Working with historical electricity demand and weather data.
 
 ---
 
-### Currently Learning
+## Currently Learning
 
 - Advanced Data Structures and Algorithms
 - Java problem-solving
@@ -72,25 +63,24 @@
 
 ---
 
-### GitHub Statistics
+## GitHub Statistics
 
-\<p align="center">
- \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&rank_icon=github&theme=transparent](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&hide_border=true\&rank_icon=github\&theme=transparent)" />
- \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&hide_border=true\&theme=transparent)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karthick-Venkatachalam&show_icons=true&hide_border=true&rank_icon=github&theme=transparent)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&hide_border=true\&theme=transparent)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karthick-Venkatachalam&layout=compact&hide_border=true&theme=transparent)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=karthick-Venkatachalam&hide_border=true&theme=transparent)
 
 ---
 
-### Connect With Me
+## Connect With Me
 
-\<p>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="YOUR_LEETCODE_URL">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square\&logo=leetcode\&logoColor=black)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](YOUR_LEETCODE_URL)
+
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 ---
 
-\<p align="center">
- \<i>Learning consistently. Building thoughtfully. Improving every day.\</i>
-\</p>
+*Learning consistently. Building thoughtfully. Improving every day.*
