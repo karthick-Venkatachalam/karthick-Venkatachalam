@@ -1,6 +1,8 @@
 # Hi, I'm Karthick V 👋
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=58A6FF&width=500&lines=Aspiring+Software+Developer;AI+%26+Data+Science+Student;Learning+DSA+%26+Backend+Development](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=19\&duration=3000\&pause=1000\&color=58A6FF\&width=500\&lines=Aspiring+Software+Developer;AI+%26+Data+Science+Student;Learning+DSA+%26+Backend+Development)" alt="Typing SVG" />
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=58A6FF&width=500&lines=Aspiring+Software+Developer;AI+%26+Data+Science+Student;Learning+DSA+%26+Backend+Development" alt="Typing SVG" />
+</p>
 
 🎓 B.Tech in Artificial Intelligence and Data Science
 💻 Interested in Software Engineering and Backend Development
