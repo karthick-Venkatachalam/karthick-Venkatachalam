@@ -38,11 +38,13 @@
 
 ## Featured Projects
 
-### 1. ATM Management System
-- Developed a Java-based ATM application.
-- Practiced object-oriented programming concepts.
-- Implemented basic ATM-related operations.
+1. Personal Study Dashboard Tracker
 
+Developed a personal dashboard to organize and track study activities.
+
+Uses Python and SQLite for application and data management.
+
+Focused on making study progress easier to monitor and manage.
 ### 2. Library Management System
 - Developed a project focused on managing library operations.
 - Explored programming logic and application structure.
