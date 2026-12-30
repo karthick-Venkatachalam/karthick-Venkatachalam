@@ -63,14 +63,6 @@
 
 ---
 
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karthick-Venkatachalam&show_icons=true&hide_border=true&rank_icon=github&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karthick-Venkatachalam&layout=compact&hide_border=true&theme=transparent)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=karthick-Venkatachalam&hide_border=true&theme=transparent)
-
 ---
 
 ## Connect With Me
