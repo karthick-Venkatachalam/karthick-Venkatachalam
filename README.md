@@ -25,13 +25,13 @@
 **Languages**
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,html,css](https://skillicons.dev/icons?i=java,python,html,css)" />
+\<img src="[https://skillicons.dev/icons?i=java,python,html,css](https://skillicons.dev/icons?i=java,python,html,css)" />
 \</p>
 
 **Database & Tools**
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode](https://skillicons.dev/icons?i=mysql,git,github,vscode)" />
+ \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode](https://skillicons.dev/icons?i=mysql,git,github,vscode)" />
 \</p>
 
 **Core Concepts**
@@ -75,8 +75,8 @@
 ### GitHub Statistics
 
 \<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&rank_icon=github&theme=transparent](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&hide_border=true\&rank_icon=github\&theme=transparent)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&hide_border=true\&theme=transparent)" />
+ \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&rank_icon=github&theme=transparent](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&hide_border=true\&rank_icon=github\&theme=transparent)" />
+ \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&hide_border=true\&theme=transparent)" />
 \</p>
 
 \<p align="center">
@@ -92,5 +92,5 @@
 ---
 
 \<p align="center">
-&#x20; \<i>Learning consistently. Building thoughtfully. Improving every day.\</i>
+ \<i>Learning consistently. Building thoughtfully. Improving every day.\</i>
 \</p>
